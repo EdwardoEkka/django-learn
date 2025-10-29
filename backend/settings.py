@@ -56,7 +56,7 @@ DATABASES = {
 }
 
 # Connect to MongoDB Atlas
-MONGO_URI = "mongodb+srv://vishalekka18:Edward123@cluster0.ezcpyyy.mongodb.net/"
+MONGO_URI = ""
 MONGO_CLIENT = pymongo.MongoClient(MONGO_URI)
 MONGO_DB = MONGO_CLIENT["test_db"]
 
